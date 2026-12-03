@@ -1,2 +1,4 @@
 # quant-lab
-My first quant research: momentum on 510300
+
+沪深300ETF（510300）日频动量信号的样本内/样本外检验。
+当前状态：环境搭建中。
